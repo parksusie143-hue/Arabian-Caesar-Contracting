@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القيصر العربي للمقاولات</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="icon" type="image/png" href="2.png">
+</head>
+<body class="light-theme">
+
+    <header class="main-header">
+        <div class="logo-area">
+            <img src="2.png" alt="Logo" class="top-logo">
+            <span class="company-name-top" data-key="company_name">القيصر العربي للمقاولات</span>
+        </div>
+
+        <nav class="nav-center">
+            <a href="index.html" class="nav-pill active" data-key="nav_home">الرئيسية</a>
+            <a href="about.html" class="nav-pill" data-key="nav_about">عن الشركة</a>
+            <a href="projects.html" class="nav-pill" data-key="nav_projects">المشاريع</a>
+            <a href="certificates.html" class="nav-pill" data-key="nav_certs">الشهادات</a>
+        </nav>
+
+        <div class="menu-side">
+            <div class="hamburger-box" id="hamburger-btn">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="settings-box" id="settings-menu">
+                <div class="menu-item">
+                    <button id="theme-btn" data-key="theme_btn">تبديل الثيم</button>
+                    <span data-key="dark_mode">الوضع الداكن</span>
+                </div>
+                <div class="menu-item">
+                    <select id="lang-switcher">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                    <span data-key="lang_label">اللغة</span>
+                </div>
+                <div class="menu-item">
+                    <div class="zoom-ctrl">
+                        <button id="z-in">+</button>
+                        <button id="z-out">-</button>
+                    </div>
+                    <span data-key="zoom_label">الزووم</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="1.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <h1 id="dynamic-text"></h1>
+            <p data-key="slogan">رؤيتنا هي التميز في عالم البناء</p>
+        </div>
+    </section>
+
+ <!-- الهيدر والـ Hero كما هما مع التأكد من وجود id="dynamic-text" -->
+
+<main class="content-area">
+    <section class="intro-section">
+        <!-- أضفت هنا data-key للترجمة -->
+        <h2 data-key="intro_heading">تعريف عن الشركة</h2>
+        <p data-key="intro_body">
+            نحن نعمل بمهنية واحترافية لضمان تقديم أعلى المعايير الهندسية والمقاولاتية. القيصر العربي للمقاولات، نضع الجودة والسلامة في صميم عملنا لنبني مستقبلاً واعداً.
+        </p>
+    </section>
+
+    <div class="copyright-section">
+        <p data-key="copy_text">جميع الحقوق محفوظة لشركة القيصر العربي للمقاولات © 2026</p>
+    </div>
+</main>
+
+    <script src="script.js"></script>
+</body>
+</html>

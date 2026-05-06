@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المشاريع - Al-Caesar Contracting</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="icon" type="image/png" href="2.png">
+</head>
+<body>
+
+     <header class="main-header">
+        <div class="logo-area">
+            <img src="2.png" alt="Logo" class="top-logo">
+            <span class="company-name-top" data-key="company_name">القيصر العربي للمقاولات</span>
+        </div>
+
+       <nav class="nav-center">
+    <a href="index.html" class="nav-pill" data-key="nav_home">الرئيسية</a>
+    <a href="about.html" class="nav-pill" data-key="nav_about">عن الشركة</a>
+    <a href="projects.html" class="nav-pill active" data-key="nav_projects">المشاريع</a> <!-- اللون الأزرق هنا الآن -->
+    <a href="certificates.html" class="nav-pill" data-key="nav_certs">الشهادات</a>
+</nav>
+
+        <div class="menu-side">
+            <div class="hamburger-box" id="hamburger-btn">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="settings-box" id="settings-menu">
+                <div class="menu-item">
+                    <button id="theme-btn" data-key="theme_btn">تبديل الثيم</button>
+                    <span data-key="dark_mode">الوضع الداكن</span>
+                </div>
+                <div class="menu-item">
+                    <select id="lang-switcher">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                    <span data-key="lang_label">اللغة</span>
+                </div>
+                <div class="menu-item">
+                    <div class="zoom-ctrl">
+                        <button id="z-in">+</button>
+                        <button id="z-out">-</button>
+                    </div>
+                    <span data-key="zoom_label">الزووم</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-area">
+        <h2 data-key="projects_title">مشاريعنا الإنشائية</h2>
+        <div class="underline"></div>
+
+        <div class="projects-wrapper">
+            <!-- مشروع 1 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="55.jpeg" alt="Project 1">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p1_title">قطاع النفط والغاز</h3>
+                    <p data-key="p1_desc">تجهيز محطات الوقود ومضخات غيلباركو وأنظمة إدارة المخزون.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 2 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="22.jpeg" alt="Project 2">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p2_title">جامعة الملك عبد الله (KAUST)</h3>
+                    <p data-key="p2_desc">تنفيذ أعمال البنية التحتية والإنشاءات التعليمية المتطورة.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 3 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="44.jpeg" alt="Project 3">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p3_title">العيوني للاستثمار والمقاولات</h3>
+                    <p data-key="p3_desc">مشاريع اللوجستيات، الحاويات المجهزة، وأعمال العزل الحراري.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 4 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="77.jpeg" alt="Project 4">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p4_title">المجمعات الفندقية - مكة</h3>
+                    <p data-key="p4_desc">بناء وتجهيز الأبراج الفندقية في المنطقة المركزية بجوار الحرم.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 5 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="66.jpeg" alt="Project 5">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p5_title">منتزه الدرناسينا - الرياض</h3>
+                    <p data-key="p5_desc">إنشاء الملاعب الرياضية، المسطحات الخضراء ومناطق الترفيه.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 6 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="88.jpeg" alt="Project 6">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p6_title">الأبراج السكنية - جدة</h3>
+                    <p data-key="p6_desc">تنفيذ المجمعات السكنية الحديثة بأعلى معايير الجودة المعمارية.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 7 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="33.jpeg" alt="Project 7">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p7_title">أعمال الحفر والتمهيد</h3>
+                    <p data-key="p7_desc">تسوية الأراضي وتجهيز المواقع الإنشائية الكبرى للمشاريع الحيوية.</p>
+                </div>
+            </div>
+
+            <!-- مشروع 8 -->
+            <div class="project-row">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="11.jpeg" alt="Project 8">
+                </div>
+                <div class="project-text">
+                    <h3 data-key="p8_title">مدينة الملك عبد الله الرياضية</h3>
+                    <p data-key="p8_desc">المشاركة في تنفيذ أعمال المقاولات لمدينة "الجوهرة المشعة".</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- نافذة التكبير -->
+    <div id="imgViewer" class="image-viewer" onclick="closeViewer()">
+        <span class="close-viewer">&times;</span>
+        <img id="fullImg" src="">
+    </div>
+
+    <footer class="copyright-section">
+        <p data-key="copy_text">&copy; All Rights Reserved for Arabian Caesar Contracting © 2026</p>
+    </footer>
+
+    <!-- تأكدي أن ملف الجافا سكربت المدمج هو نفسه الذي نستخدمه -->
+    <script src="script.js"></script>
+</body>
+</html>

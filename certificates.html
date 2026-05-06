@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشهادات والوثائق - Al-Caesar Contracting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="2.png">
+</head>
+<body class="light-theme">
+
+    <header class="main-header">
+        <div class="logo-area">
+            <img src="2.png" alt="Logo" class="top-logo">
+            <span class="company-name-top" data-key="company_name">القيصر العربي للمقاولات</span>
+        </div>
+        <nav class="nav-center">
+            <a href="index.html" class="nav-pill" data-key="nav_home">الرئيسية</a>
+            <a href="about.html" class="nav-pill" data-key="nav_about">عن الشركة</a>
+            <a href="projects.html" class="nav-pill" data-key="nav_projects">المشاريع</a>
+            <a href="certificates.html" class="nav-pill active" data-key="nav_certs">الشهادات</a>
+        </nav>
+        <div class="menu-side">
+            <div class="hamburger-box" id="hamburger-btn"><span></span><span></span><span></span></div>
+            <div class="settings-box" id="settings-menu">
+                <div class="menu-item">
+                    <button id="theme-btn" data-key="theme_btn">تبديل</button>
+                    <span data-key="dark_mode">الوضع الداكن</span>
+                </div>
+                <div class="menu-item">
+                    <select id="lang-switcher">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                    <span data-key="lang_label">اللغة</span>
+                </div>
+                <div class="menu-item">
+                    <div class="zoom-ctrl">
+                        <button id="z-in">+</button>
+                        <button id="z-out">-</button>
+                    </div>
+                    <span data-key="zoom_label">الزووم</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-area">
+        <h2 data-key="certs_title">الشهادات والوثائق الرسمية</h2>
+        <div class="underline"></div>
+
+        <div class="projects-wrapper">
+            <!-- الصور التسعة مأخوذة من الصور المرفقة -->
+            <!-- تأكدي من تسمية الصور بأسماء من c1 إلى c9 في مجلد المشروع -->
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="111.jpeg" alt="Certificate 1">
+                </div>
+                <p class="cert-label" data-key="cert_1">عقد اتفاقية - شركة عبر المملكة</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="./1.jpeg" alt="ISO Certificate">
+                </div>
+                <p class="cert-label" data-key="cert_2">شهادة الآيزو ISO 9001:2015</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="222.jpeg" alt="Purchase Order">
+                </div>
+                <p class="cert-label" data-key="cert_3">أمر شراء وعقود تنفيذية</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="888.jpeg" alt="Partners">
+                </div>
+                <p class="cert-label" data-key="cert_4">شركاء النجاح والقطاع الحكومي</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="333.jpeg" alt="Project List">
+                </div>
+                <p class="cert-label" data-key="cert_5">قائمة كبار العملاء والمشاريع</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="666.jpeg" alt="Introduction">
+                </div>
+                <p class="cert-label" data-key="cert_6">مقدمة ورؤية المؤسسة</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="777.jpeg" alt="Structure">
+                </div>
+                <p class="cert-label" data-key="cert_7">الهيكل التنظيمي للشركة</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="555.jpeg" alt="General Info">
+                </div>
+                <p class="cert-label" data-key="cert_8">معلومات عامة وبيانات التواصل</p>
+            </div>
+
+            <div class="project-row cert-card">
+                <div class="project-frame" onclick="viewImage(this.querySelector('img'))">
+                    <span class="zoom-btn">🔍</span>
+                    <img src="444.jpeg" alt="Projects Value">
+                </div>
+                <p class="cert-label" data-key="cert_9">بيانات المشاريع المنفذة وقيمتها</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="imgViewer" class="image-viewer" onclick="closeViewer()">
+        <span class="close-viewer">&times;</span>
+        <img id="fullImg" src="">
+    </div>
+
+    <footer class="copyright-section">
+        <p data-key="copy_text">جميع الحقوق محفوظة لشركة القيصر العربي للمقاولات © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
